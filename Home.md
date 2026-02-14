@@ -5,7 +5,7 @@
 * qx
   * qxeventd
     * sql
-    * openEvent
+    * event
       * 1
       * 2
       * 3
