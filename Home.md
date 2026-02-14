@@ -10,6 +10,7 @@
 * `qx` - services mount root
   * qxeventd
     * eventctl - `createEvent(@,wr)`, `readEvent(rd)`, `updateEvent(@,wr)`, `deleteEvent(@,wr)`, `listEvents(rd)`, `openEvent(rd)`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
+    * openEvent
       * 1 - `close(su)`
       * 2
       * 3
