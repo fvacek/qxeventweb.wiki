@@ -9,16 +9,16 @@
 **SHV tree**
 * `qx` - services mount root
   * qxeventd
-    * eventctl - `createEvent(@,wr)`, `readEvent(rd)`, `updateEvent(@,wr)`, `deleteEvent(@,wr)`, `listEvents(rd)`, `openEvent(rd)`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
+    * eventctl - `createEvent(owner)[@,wr]`, `readEvent(event_id)[rd]`, `updateEvent(event_id, rec)[@,wr]`, `deleteEvent(api_token)[@,wr]`, `listEvents()[rd]`, `openEvent(id)[rd]`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
     * openEvent
-      * 1 - `close(su)`
+      * 1 - `close()[su]`
       * 2
       * 3
    * eventdb
      * 1
        * .app
        * .device
-       * sql - `create(DT,wr)`, `read(rd)`, `update(DT,wr)`, `delete(DT,wr)`, `list(rd)`
+       * sql - `create()[DT,wr]`, `read()[rd]`, `update()[DT,wr]`, `delete()[DT,wr]`, `list()[rd]`
      * 2
      * 3
 
