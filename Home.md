@@ -13,7 +13,7 @@
      * 1
        * .app
        * .device
-       * sql
+       * sql - `create`, `read`, `update`, `delete`, `list`
      * 2
      * 3
 
