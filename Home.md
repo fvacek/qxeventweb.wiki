@@ -1,15 +1,12 @@
 # qxeventweb wiki!
 
 ## Deployment structure
-`rd` - anonymous user
+- `rd` - anonymous user
+- `@` - user authorized by email
+- `AT` - `API_TOKEN` param or `user_id`
+- `DT` - `DB_TOKEN` in `user_id`
 
-`@` - user authorized by email
-
-`AT` - `API_TOKEN` param or `user_id`
-
-`DT` - `DB_TOKEN` in `user_id`
-
-* qx
+* `qx` - services mount root
   * qxeventd
     * eventctl - `createEvent(@,wr)`, `readEvent(rd)`, `updateEvent(@,AT,wr)`, `deleteEvent(@,AT,wr)`, `listEvents(rd)`, `openEvent(rd)`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
       * 1 - `close(su)`
