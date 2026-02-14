@@ -5,7 +5,7 @@
 * qx
   * qxeventd
     * sql
-    * eventctl - `createEvent`, `readEvent`, `updateEvent`, `deleteEvent`, `listEvents`
+    * eventctl - `createEvent`, `readEvent`, `updateEvent`, `deleteEvent`, `listEvents`, `openEvent`, `:recchng`
       * 1
       * 2
       * 3
