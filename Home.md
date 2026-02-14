@@ -11,6 +11,9 @@
       * 3
    * events
      * 1
+       * .app
+       * .device
+       * sql
      * 2
      * 3
 
