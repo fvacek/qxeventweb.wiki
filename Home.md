@@ -4,7 +4,7 @@
 - `rd` - anonymous user
 - `@` - user authorized by email
 - `AT` - `API_TOKEN` param or `user_id`
-- `DT` - `DB_TOKEN` in `user_id`
+- `DT` - `DB_TOKEN` in `user_id` see [DB access config](https://github.com/fvacek/qxsql/wiki#accessconfig-json)
 
 **SHV tree**
 * `qx` - services mount root
