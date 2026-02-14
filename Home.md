@@ -2,14 +2,14 @@
 
 ## Deployment structure
 - `rd` - anonymous user
-- `@` - user authorized by email
+- `@` - user authorized by email, event owner
 - `AT` - `API_TOKEN` param or `user_id`
-- `DT` - `DB_TOKEN` in `user_id` see [DB access config](https://github.com/fvacek/qxsql/wiki#accessconfig-json)
+- `DT` - `DB_TOKEN` in `user_id`, API_TOKEN is universal DB_TOKEN, see [DB access config](https://github.com/fvacek/qxsql/wiki#accessconfig-json)
 
 **SHV tree**
 * `qx` - services mount root
   * qxeventd
-    * eventctl - `createEvent(@,wr)`, `readEvent(rd)`, `updateEvent(@,AT,wr)`, `deleteEvent(@,AT,wr)`, `listEvents(rd)`, `openEvent(rd)`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
+    * eventctl - `createEvent(@,wr)`, `readEvent(rd)`, `updateEvent(@,wr)`, `deleteEvent(@,wr)`, `listEvents(rd)`, `openEvent(rd)`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
       * 1 - `close(su)`
       * 2
       * 3
