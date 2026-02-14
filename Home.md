@@ -4,7 +4,7 @@
 - `rd` - anonymous user
 - `@` - user authorized by email, event owner
 - `AT` - `API_TOKEN` param or `user_id`
-- `DT` - `DB_TOKEN` in `user_id`, API_TOKEN is universal DB_TOKEN, see [DB access config](https://github.com/fvacek/qxsql/wiki#accessconfig-json)
+- `DT` - `DB_TOKEN` in `user_id`, `API_TOKEN` is universal `DB_TOKEN`, see [DB access config](https://github.com/fvacek/qxsql/wiki#accessconfig-json)
 
 **SHV tree**
 * `qx` - services mount root
