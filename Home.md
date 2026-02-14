@@ -12,7 +12,7 @@
 * qx
   * qxeventd
     * eventctl - `createEvent(@,wr)`, `readEvent(rd)`, `updateEvent(@,AT,wr)`, `deleteEvent(@,AT,wr)`, `listEvents(rd)`, `openEvent(rd)`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
-      * 1
+      * 1 - `close(su)`
       * 2
       * 3
    * eventdb
