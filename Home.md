@@ -5,7 +5,7 @@
 * qx
   * qxeventd
     * sql
-    * eventctl
+    * eventctl - `createEvent`, `readEvent`, `updateEvent`, `deleteEvent`, `listEvents`
       * 1
       * 2
       * 3
