@@ -5,7 +5,7 @@
 * qx
   * qxeventd
     * sql
-    * eventpcs
+    * eventps
       * 1
       * 2
       * 3
