@@ -17,7 +17,7 @@
      * 1
        * .app
        * .device
-       * sql - `create(DT,rw)`, `read(rd)`, `update(DT,wr)`, `delete(DT,wr)`, `list(rd)`
+       * sql - `create(DT,wr)`, `read(rd)`, `update(DT,wr)`, `delete(DT,wr)`, `list(rd)`
      * 2
      * 3
 
