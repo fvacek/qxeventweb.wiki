@@ -2,9 +2,15 @@
 
 ## Deployment structure
 
+`@` - user authorized by email
+
+`AT` - `API_TOKEN` param or `user_id`
+
+`DT` - `DB_TOKEN` in `user_id`
+
 * qx
   * qxeventd
-    * eventctl - `createEvent`, `readEvent`, `updateEvent`, `deleteEvent`, `listEvents`, `openEvent`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
+    * eventctl - `createEvent(@,wr)`, `readEvent(rd)`, `updateEvent(@,AT,wr)`, `deleteEvent(@,AT,wr)`, `listEvents(rd)`, `openEvent(rd)`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
       * 1
       * 2
       * 3
@@ -12,7 +18,7 @@
      * 1
        * .app
        * .device
-       * sql - `create`, `read`, `update`, `delete`, `list`
+       * sql - `create(DT,rw)`, `read(rd)`, `update(DT,wr)`, `delete(DT,wr)`, `list(rd)`
      * 2
      * 3
 
