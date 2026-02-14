@@ -1,6 +1,7 @@
 # qxeventweb wiki!
 
 ## Deployment structure
+`rd` - anonymous user
 
 `@` - user authorized by email
 
