@@ -4,7 +4,6 @@
 
 * qx
   * qxeventd
-    * sql
     * eventctl - `createEvent`, `readEvent`, `updateEvent`, `deleteEvent`, `listEvents`, `openEvent`, [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
       * 1
       * 2
