@@ -27,6 +27,14 @@
 # QX tree definition
 ---
 types:
+  ApiToken:
+    type: String
 nodes:
+  qx:
+    nodes:
+      qxeventd:
+        methods:
+          createEvent:
+            result: ApiToken
 ```
 
