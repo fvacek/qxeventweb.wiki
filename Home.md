@@ -74,7 +74,7 @@ nodes:
         nodes:
           1:
             nodes:
-              sql:
+              sql: &qx_sql_api
                 methods:
                   create:
                     param: "{s:table,{s|i|b|t|n}:record}"
@@ -102,5 +102,17 @@ nodes:
                     param: "{s:table,[s]|n:fields,i|n:ids_above,i|n:limit}"
                     result: "[{s|i|b|t|n}]"
                     access: rd
+                  query:
+                    param: "[s:query,{s|i|b|t|n}:params]"
+                    result: "{{s:name}:fields,[[s|i|b|t|n]]:rows}"
+                    access: rd
+                  exec:
+                    param: "[s:query,{s|i|b|t|n}:params]"
+                    result: "{i:rows_affected,i|n:insert_id}"
+                    access: wr
+                  transaction:
+                    param: "[s:query,[[s|i|b|t|n]]:params]"
+                    result: n
+                    access: wr
 ```
 
