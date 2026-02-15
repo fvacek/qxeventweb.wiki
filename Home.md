@@ -27,14 +27,47 @@
 # QX tree definition
 ---
 types:
-  ApiToken:
-    type: String
+  ApiToken: s
+  EventId: i
+  EventOwner: s #QxEventWeb user login email
+  Record: {?}
 nodes:
   qx:
     nodes:
       qxeventd:
         methods:
-          createEvent:
+          getApiToken:
+            param: EventId
             result: ApiToken
+            access: ssrv
+            description: Enables admin to get API_TOKEN of event by event_id
+          createEvent:
+            param: EventOwner
+            result: ApiToken
+            access: wr
+            signal: recchng
+            description: If caller access level > wr, then user_id may not be event_owner
+          readEvent:
+            param: ApiToken
+            result: Record
+            access: rd
+          updateEvent:
+            param: [ApiToken,Record]
+            result: b
+            access: wr
+            signal: recchng
+          deleteEvent:
+            param: ApiToken
+            result: b
+            access: wr
+            signal: recchng
+          openEvent:
+            param: EventId
+            result: Record
+            access: rd
+          eventList:
+            result: [Record]
+            access: rd
+            description: Records returned doesn't contain API_TOKEN
 ```
 
