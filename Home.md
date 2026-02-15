@@ -98,5 +98,9 @@ nodes:
                     signal: recchng
                     access: wr
                     description: If access level < wr, then DB_TOKEN from user_id is used
+                  list:
+                    param: "{s:table,[s]|n:fields,i|n:ids_above,i|n:limit}"
+                    result: "[{s|i|b|t|n}]"
+                    access: rd
 ```
 
