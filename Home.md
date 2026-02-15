@@ -18,7 +18,7 @@
      * 1
        * .app
        * .device
-       * sql - `create(rec)[DT,wr]`, `read(id)[rd]`, `update(id,rec)[DT,wr]`, `delete(id)[DT,wr]`, `list()[rd]`
+       * sql - `create(rec)[DT,wr]`, `read(id)[rd]`, `update(id,rec)[DT,wr]`, `delete(id)[DT,wr]`, `list()[rd]`, see https://github.com/fvacek/qxsql/blob/2b7fe206cc734b4d33295e6f0ab907f95232817d/src/sql/mod.rs#L31
      * 2
      * 3
 
