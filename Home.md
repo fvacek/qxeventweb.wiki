@@ -22,4 +22,11 @@
      * 2
      * 3
 
+[SHV TREE yaml doc](https://silicon-heaven.gitlab.io/shvtree/master/tree.html#example-tree)
+```yaml
+# QX tree definition
+---
+types:
+nodes:
+```
 
