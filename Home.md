@@ -27,7 +27,8 @@
 # QX tree definition
 ---
 types:
-  ApiToken: s
+  ApiToken: s # format "AT-xxxxxxx"
+  DbToken: s # format "DT-xxxxxxx"
   EventId: i
   EventOwner: s #QxEventWeb user login email
   Record: "{?}"
@@ -78,6 +79,24 @@ nodes:
                   create:
                     param: "{s:table,{s|i|b|t|n}:record}"
                     result: i
-
+                    signal: recchng
+                    access: wr
+                    description: If access level < wr, then DB_TOKEN from user_id is used
+                  read:
+                    param: "{s:table,i:id,{s}|n:fields}"
+                    result: "{s|i|b|t|n}|n"
+                    access: rd
+                  update:
+                    param: "{s:table,i:id,{s|i|b|t|n}:record}"
+                    result: b
+                    signal: recchng
+                    access: wr
+                    description: If access level < wr, then DB_TOKEN from user_id is used
+                  delete:
+                    param: "{s:table,i:id}"
+                    result: b
+                    signal: recchng
+                    access: wr
+                    description: If access level < wr, then DB_TOKEN from user_id is used
 ```
 
