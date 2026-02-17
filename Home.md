@@ -14,7 +14,7 @@ types:
   EventId: i
   EventOwner: s #QxEventWeb user login email
   Record: "{?}"
-  DbAccessConfig: "{{[s]}:tokens,{{{s}:tabkes,s:fallback}:access}:roles}"
+  DbAccess: "{{[s]}:tokens,{{{s}:tabkes,s:fallback}:access}:roles}"
 
 nodes:
   QxEventd:
@@ -54,7 +54,7 @@ nodes:
 
   QxSqlDb:
   - name: setDbAccess
-    param: DbAccessConfig
+    param: DbAccess
     result: n
     access: cfg
     description: Set DB access rules
