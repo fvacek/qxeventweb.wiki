@@ -14,6 +14,7 @@ types:
   EventId: i
   EventOwner: s #QxEventWeb user login email
   Record: "{?}"
+
 nodes:
   QxEventd:
    - name: getApiToken
@@ -49,6 +50,7 @@ nodes:
      result: "[Record]"
      access: rd
      description: Records returned doesn't contain API_TOKEN
+
   QxSqlDb:
   - name: create
     param: "{s:table,{s|i|b|t|n}:record}"
