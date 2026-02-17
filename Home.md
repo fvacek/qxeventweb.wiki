@@ -11,7 +11,6 @@ types:
   EventId: i
   EventOwner: s #QxEventWeb user login email
   Record: "{?}"
-  DbAccess: "{{[s]}:tokens,{{{s}:tabkes,s:fallback}:access}:roles}"
 
 nodes:
   QxSqlApi:
@@ -87,7 +86,7 @@ nodes:
 
   EventCtl:
    - name: addLateEntry
-     param: "{?}"
+     param: Record
      result: i # new late entry ID
      access: wr
 
