@@ -79,7 +79,7 @@ nodes:
      param: EventId
      result: Record
      access: rd
-   - name: eventList
+   - name: listEvents
      result: "[Record]"
      access: rd
      description: Records returned doesn't contain API_TOKEN
