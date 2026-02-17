@@ -1,8 +1,7 @@
 # qxeventweb wiki!
 
 ## Deployment structure
-* [SHV TREE yaml doc](https://silicon-heaven.gitlab.io/shvtree/master/tree.html#example-tree)
-* [DB access config](https://github.com/fvacek/qxsql/wiki#accessconfig-json)
+* [SHV TREE yaml doc](https://github.com/silicon-heaven/libshvgate-rs/blob/main/tree_example.yaml)
 * [recchng](https://github.com/fvacek/qxsql/wiki#recchng)
 
 ```yaml
