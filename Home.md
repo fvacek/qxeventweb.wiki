@@ -14,6 +14,7 @@ types:
   EventId: i
   EventOwner: s #QxEventWeb user login email
   Record: "{?}"
+  DbAccessConfig: "{{[s]}:tokens,{{{s}:tabkes,s:fallback}:access}:roles}"
 
 nodes:
   QxEventd:
@@ -52,6 +53,14 @@ nodes:
      description: Records returned doesn't contain API_TOKEN
 
   QxSqlDb:
+  - name: setDbAccess
+    param: DbAccessConfig
+    result: n
+    access: cfg
+    description: Set DB access rules
+
+
+  QxSqlApi:
   - name: create
     param: "{s:table,{s|i|b|t|n}:record}"
     result: i
@@ -95,11 +104,9 @@ tree:
   qx:
     qxeventd: QxEventd
     eventdb:
-      1: 
-        sql: QxSqlDb
-      2: 
-        sql: QxSqlDb
-      3: 
-        sql: QxSqlDb
+      1: QxSqlDb
+      1/sql: QxSqlApi
+      4: QxSqlDb
+      4/sql: QxSqlApi
 ```
 
